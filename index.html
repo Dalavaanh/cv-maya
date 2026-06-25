@@ -3,11 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Maya Thongsythavong | CV interactif</title>
-  <meta name="description" content="CV interactif de Maya Thongsythavong — ingénierie, UI/UX design, communication digitale, IA et projets créatifs." />
-  <meta property="og:title" content="Maya Thongsythavong | CV interactif" />
-  <meta property="og:description" content="Un profil hybride entre ingénierie, design digital, communication, créativité et innovation." />
-  <meta property="og:type" content="website" />
+  <title>Maya Thongsythavong | Portfolio interactif</title>
+  <meta name="description" content="Portfolio interactif de Maya Thongsythavong — ingénierie, UI/UX design, communication digitale, innovation et projets créatifs." />
   <style>
     :root {
       --bg: #f6f1eb;
@@ -16,7 +13,7 @@
       --surface-strong: #fffaf5;
       --text: #191614;
       --muted: #74685f;
-      --line: rgba(25,22,20,0.09);
+      --line: rgba(25,22,20,0.10);
       --accent: #b9866c;
       --accent-2: #8b5e4b;
       --accent-soft: rgba(185,134,108,0.16);
@@ -49,14 +46,13 @@
       inset: 0;
       background-image: linear-gradient(rgba(25,22,20,0.025) 1px, transparent 1px), linear-gradient(90deg, rgba(25,22,20,0.025) 1px, transparent 1px);
       background-size: 48px 48px;
-      mask-image: linear-gradient(to bottom, rgba(0,0,0,0.4), transparent 76%);
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,0.45), transparent 78%);
       pointer-events: none;
       z-index: -1;
     }
 
     a { color: inherit; text-decoration: none; }
     img { max-width: 100%; display: block; }
-
     .container { width: min(calc(100% - 34px), var(--max)); margin: 0 auto; }
 
     .nav-wrap {
@@ -64,21 +60,21 @@
       top: 0;
       z-index: 100;
       backdrop-filter: blur(18px);
-      background: rgba(246,241,235,0.78);
+      background: rgba(246,241,235,0.80);
       border-bottom: 1px solid var(--line);
     }
 
     .nav { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 15px 0; }
-    .brand { font-weight: 800; letter-spacing: -0.02em; display: flex; gap: 10px; align-items: center; }
+    .brand { font-weight: 850; letter-spacing: -0.02em; display: flex; gap: 10px; align-items: center; }
     .brand-mark { width: 13px; height: 13px; background: var(--accent); border-radius: 999px; box-shadow: 0 0 0 8px var(--accent-soft); }
     .nav-links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
-    .nav-links a { color: var(--muted); font-size: 0.92rem; font-weight: 650; transition: 0.25s ease; }
+    .nav-links a { color: var(--muted); font-size: 0.92rem; font-weight: 700; transition: 0.25s ease; }
     .nav-links a:hover, .nav-links a.active { color: var(--text); }
 
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 10px;
       padding: 13px 18px; border-radius: 999px; border: 1px solid transparent;
-      font-weight: 750; transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+      font-weight: 800; transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
       cursor: pointer;
     }
     .btn:hover { transform: translateY(-2px); }
@@ -97,27 +93,27 @@
     }
     .eyebrow {
       display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; background: var(--accent-soft);
-      color: var(--accent-2); border-radius: 999px; font-size: 0.88rem; font-weight: 800; margin-bottom: 18px;
+      color: var(--accent-2); border-radius: 999px; font-size: 0.88rem; font-weight: 850; margin-bottom: 18px;
     }
     h1, h2, h3 { margin: 0 0 12px; line-height: 1.08; }
     h1 { font-size: clamp(2.5rem, 6vw, 5rem); letter-spacing: -0.065em; }
     h2 { font-size: clamp(1.65rem, 3vw, 2.5rem); letter-spacing: -0.045em; }
     h3 { font-size: 1.08rem; letter-spacing: -0.015em; }
     .lead { font-size: 1.09rem; color: var(--muted); max-width: 62ch; }
-    .highlight { color: var(--text); font-weight: 750; }
+    .highlight { color: var(--text); font-weight: 800; }
     .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin: 28px 0 24px; }
     .hero-meta { display: flex; gap: 12px; flex-wrap: wrap; }
-    .pill { padding: 10px 14px; border-radius: 999px; background: rgba(255,255,255,0.82); border: 1px solid var(--line); font-size: 0.92rem; font-weight: 650; color: var(--ink); }
+    .pill { padding: 10px 14px; border-radius: 999px; background: rgba(255,255,255,0.82); border: 1px solid var(--line); font-size: 0.92rem; font-weight: 700; color: var(--ink); }
 
     .portrait-card {
       background: linear-gradient(180deg, rgba(255,255,255,0.76), rgba(255,250,245,0.95)); border: 1px solid rgba(255,255,255,0.78);
       border-radius: 32px; padding: 18px; box-shadow: var(--shadow); position: relative; z-index: 1;
     }
-    .portrait-card::before { content: "Concevoir • Structurer • Innover • Valoriser"; display: block; padding: 0 4px 12px; color: var(--muted); font-size: 0.9rem; font-weight: 750; }
+    .portrait-card::before { content: "Concevoir • Structurer • Innover • Valoriser"; display: block; padding: 0 4px 12px; color: var(--muted); font-size: 0.9rem; font-weight: 800; }
     .portrait { aspect-ratio: 4 / 5; border-radius: 26px; overflow: hidden; background: #ede4da; border: 1px solid rgba(185,134,108,0.18); }
-    .portrait img { width: 100%; height: 100%; object-fit: cover; }
+    .portrait img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
 
-    section { padding: 31px 0; }
+    section { padding: 32px 0; }
     .section-head { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin-bottom: 22px; }
     .section-intro, .muted { color: var(--muted); }
     .grid { display: grid; gap: 18px; }
@@ -131,7 +127,6 @@
     }
     .card.soft { background: rgba(255,255,255,0.68); backdrop-filter: blur(12px); }
     .card:hover { transform: translateY(-3px); transition: transform 0.25s ease; }
-
     .quote-card { font-size: 1.35rem; line-height: 1.35; letter-spacing: -0.035em; }
     .quote-card strong { color: var(--accent-2); }
 
@@ -144,14 +139,16 @@
     }
 
     .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
-    .chip { background: var(--accent-soft); color: var(--accent-2); padding: 8px 12px; border-radius: 999px; font-size: 0.86rem; font-weight: 750; }
-
+    .chip { background: var(--accent-soft); color: var(--accent-2); padding: 8px 12px; border-radius: 999px; font-size: 0.86rem; font-weight: 800; }
     .skill-icon { font-size: 1.55rem; margin-bottom: 8px; }
-    .timeline-item { display: grid; grid-template-columns: 170px 1fr; gap: 18px; padding: 22px 0; border-top: 1px solid var(--line); }
-    .timeline-item:first-child { border-top: none; padding-top: 0; }
-    .timeline-date { font-weight: 800; color: var(--accent-2); font-size: 0.95rem; }
-    .job-title { font-size: 1.12rem; font-weight: 850; margin-bottom: 4px; }
-    .company { color: var(--muted); margin-bottom: 10px; font-weight: 650; }
+
+    .timeline-card { padding: 0; }
+    .timeline-section-title { padding: 24px 25px 8px; color: var(--accent-2); font-weight: 900; letter-spacing: -0.02em; }
+    .timeline-item { display: grid; grid-template-columns: 170px 1fr; gap: 18px; padding: 22px 25px; border-top: 1px solid var(--line); }
+    .timeline-date { font-weight: 850; color: var(--accent-2); font-size: 0.95rem; }
+    .job-title { font-size: 1.12rem; font-weight: 900; margin-bottom: 4px; }
+    .company { color: var(--muted); margin-bottom: 10px; font-weight: 700; }
+    .timeline-badge { display: inline-flex; margin-top: 6px; padding: 7px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-2); font-size: .82rem; font-weight: 850; }
 
     .project-card { display: flex; flex-direction: column; gap: 14px; height: 100%; }
     .project-cover {
@@ -161,26 +158,20 @@
     }
     .project-cover::after { content: "↗"; position: absolute; right: 16px; top: 12px; font-size: 1.2rem; opacity: 0.55; }
     .project-tags { list-style: none; padding: 0; margin: 0; display: flex; gap: 10px; flex-wrap: wrap; }
-    .project-tags li { background: var(--accent-soft); color: var(--accent-2); padding: 8px 12px; border-radius: 999px; font-size: 0.86rem; font-weight: 750; }
-
+    .project-tags li { background: var(--accent-soft); color: var(--accent-2); padding: 8px 12px; border-radius: 999px; font-size: 0.86rem; font-weight: 800; }
     .project-card.upcoming { border-style: dashed; background: rgba(255,255,255,0.52); }
     .project-card.upcoming .project-cover { background: linear-gradient(135deg, rgba(116,104,95,0.10), rgba(255,255,255,0.76)), #f4eee8; color: var(--muted); }
-    .card a { color: var(--accent-2); font-weight: 750; text-decoration: underline; text-underline-offset: 3px; }
+    .card a { color: var(--accent-2); font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
 
     .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 10px; }
     .stat { padding: 19px; border-radius: 24px; background: rgba(255,255,255,0.76); border: 1px solid var(--line); text-align: center; }
     .stat strong { display: block; font-size: 1.55rem; margin-bottom: 5px; }
     .stat span { color: var(--muted); font-size: 0.92rem; }
-
-    .values .card { min-height: 170px; }
     .big-number { font-size: 2.4rem; font-weight: 900; color: rgba(185,134,108,0.38); line-height: 1; margin-bottom: 8px; }
-
     .contact-card { display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: center; }
     .footer { padding: 36px 0 60px; color: var(--muted); font-size: 0.95rem; }
-
     .fade-up { opacity: 0; transform: translateY(24px); transition: opacity 0.75s ease, transform 0.75s ease; }
     .fade-up.show { opacity: 1; transform: translateY(0); }
-
     .cursor-dot { width: 10px; height: 10px; border-radius: 999px; background: var(--accent); position: fixed; left: 0; top: 0; pointer-events: none; z-index: 9999; opacity: 0.65; transform: translate(-50%, -50%); }
 
     @media (max-width: 980px) {
@@ -193,6 +184,8 @@
       .nav-links { gap: 12px; }
       .hero { padding-top: 28px; }
       .hero-card, .card { padding: 22px; }
+      .timeline-item { padding: 20px 22px; }
+      .timeline-section-title { padding-left: 22px; }
       h1 { font-size: 2.55rem; }
       .stats { grid-template-columns: 1fr; }
       .cursor-dot { display: none; }
@@ -208,7 +201,8 @@
         <a href="#apropos">À propos</a>
         <a href="#competences">Compétences</a>
         <a href="#projets">Projets</a>
-        <a href="#parcours">Parcours</a>
+        <a href="#formation">Formation</a>
+        <a href="#experiences">Expériences</a>
         <a href="#contact">Contact</a>
       </div>
     </div>
@@ -219,25 +213,27 @@
       <div class="container">
         <div class="hero-card fade-up">
           <div>
-            <div class="eyebrow">CV interactif · Créativité · Innovation · Design digital</div>
-            <h1>Créer des ponts entre ingénierie, design et innovation.</h1>
+            <div class="eyebrow">Portfolio interactif · Créativité & innovation</div>
+            <h1>Maya<br>Thongsythavong</h1>
             <p class="lead">
-              Étudiante à l'ECAM LaSalle et diplômée d'un Bachelor Concepteur Designer UI, je développe un profil hybride entre <span class="highlight">analyse</span>, <span class="highlight">créativité</span> et <span class="highlight">communication digitale</span>.
-              Mon objectif : concevoir des projets cohérents, esthétiques et utiles, en reliant la réflexion technique à l'expérience humaine.
+              Profil hybride entre <span class="highlight">ingénierie</span>, <span class="highlight">design digital</span> et <span class="highlight">communication</span>.
+              J'aime transformer une idée en projet structuré, esthétique et utile, avec une approche à la fois analytique et créative.
             </p>
             <div class="hero-actions">
               <a class="btn btn-primary" href="#projets">Voir mes projets</a>
               <a class="btn btn-secondary" href="mailto:thongsythavong.maya@gmail.com">Me contacter</a>
             </div>
             <div class="hero-meta">
-              <div class="pill">Ingénierie</div>
+              <div class="pill">ECAM LaSalle</div>
               <div class="pill">UI/UX Design</div>
               <div class="pill">Communication digitale</div>
-              <div class="pill">Innovation créative</div>
+              <div class="pill">Innovation</div>
             </div>
           </div>
           <div class="portrait-card">
-            <div class="portrait"><img src="photo-cv.png" alt="Photo de Maya Thongsythavong" /></div>
+            <div class="portrait">
+              <img src="photo-cv.png" alt="Portrait de Maya Thongsythavong" />
+            </div>
           </div>
         </div>
       </div>
@@ -248,26 +244,20 @@
         <div class="section-head fade-up">
           <div>
             <h2>À propos</h2>
-            <p class="section-intro">Un aperçu de mon parcours, de ma méthode et de ma sensibilité créative.</p>
+            <p class="section-intro">Une identité entre logique, esthétique et stratégie.</p>
           </div>
         </div>
         <div class="grid grid-2">
           <article class="card soft quote-card fade-up">
-            <p>
-              Je construis mon parcours autour d'une conviction : un projet réussi doit être à la fois clair, esthétique, fonctionnel et pensé pour les personnes qui vont l'utiliser.
-              Mon double profil en ingénierie et en design UI me permet d'aborder les projets avec méthode, tout en conservant une forte sensibilité visuelle et créative.
-            </p>
-            <p><strong>Analyse, créativité et communication : ma manière de concevoir.</strong></p>
+            Je suis passionnée par la création d'expériences qui allient <strong>esthétique</strong>, <strong>réflexion</strong> et <strong>innovation</strong>.
           </article>
           <article class="card fade-up">
-            <h3>Ce que j'apporte</h3>
-            <ul class="mini-list">
-              <li>Une vision créative et orientée utilisateur</li>
-              <li>Une réflexion analytique héritée de l'ingénierie</li>
-              <li>Une vraie curiosité pour le digital, la communication et l'innovation</li>
-              <li>Une capacité à apprendre vite et à m'adapter</li>
-              <li>Une approche professionnelle, humaine et soignée</li>
-            </ul>
+            <p>
+              Mon parcours mêlant ingénierie et design m'a appris à associer réflexion analytique et créativité pour concevoir des projets cohérents, structurés et centrés sur l'utilisateur.
+            </p>
+            <p>
+              Curieuse et polyvalente, j'aime relever de nouveaux défis, apprendre continuellement et transformer une idée en réalisation concrète : site web, identité visuelle, stratégie de communication ou expérience digitale.
+            </p>
           </article>
         </div>
       </div>
@@ -278,7 +268,7 @@
         <div class="section-head fade-up">
           <div>
             <h2>Compétences</h2>
-            <p class="section-intro">Un profil hybride : design, technique, stratégie de communication et créativité.</p>
+            <p class="section-intro">Des compétences créatives, techniques et relationnelles.</p>
           </div>
         </div>
         <div class="grid grid-4">
@@ -286,53 +276,56 @@
             <div class="skill-icon">🎨</div>
             <h3>Design</h3>
             <ul>
-              <li>UI Design</li><li>UX Thinking</li><li>Wireframing</li><li>Prototypage</li><li>Branding</li><li>Suite Adobe</li><li>Figma</li>
+              <li>UI Design</li>
+              <li>UX Thinking</li>
+              <li>Identité visuelle</li>
+              <li>Wireframing</li>
+              <li>Prototypage</li>
+              <li>Adobe Photoshop, Illustrator, InDesign</li>
             </ul>
           </article>
           <article class="card skill-group fade-up">
             <div class="skill-icon">💻</div>
-            <h3>Web & digital</h3>
+            <h3>Web</h3>
             <ul>
-              <li>HTML / CSS</li><li>Responsive design</li><li>Création de sites</li><li>GitHub</li><li>WordPress</li><li>SEO</li><li>Structuration de contenu</li>
+              <li>HTML / CSS</li>
+              <li>Responsive design</li>
+              <li>Création de sites internet</li>
+              <li>WordPress</li>
+              <li>GitHub</li>
+              <li>Structuration de contenu</li>
             </ul>
           </article>
           <article class="card skill-group fade-up">
             <div class="skill-icon">📣</div>
             <h3>Communication</h3>
             <ul>
-              <li>Community management</li><li>Création de contenu</li><li>Storytelling</li><li>Stratégie de communication</li><li>Veille tendances</li><li>Expérience client</li>
+              <li>Stratégie de communication</li>
+              <li>Community management</li>
+              <li>Création de contenu</li>
+              <li>Storytelling</li>
+              <li>SEO</li>
+              <li>Expérience client</li>
             </ul>
           </article>
           <article class="card skill-group fade-up">
             <div class="skill-icon">⚙️</div>
-            <h3>Ingénierie & méthode</h3>
+            <h3>Méthode</h3>
             <ul>
-              <li>Gestion de projet</li><li>Analyse</li><li>Résolution de problèmes</li><li>Lean Six Sigma</li><li>Organisation</li><li>Rigueur</li><li>Travail d'équipe</li>
+              <li>Gestion de projet</li>
+              <li>Analyse et résolution de problèmes</li>
+              <li>Organisation</li>
+              <li>Lean Six Sigma</li>
+              <li>Travail en équipe</li>
+              <li>Adaptabilité</li>
             </ul>
           </article>
         </div>
         <div class="stats fade-up">
-          <div class="stat"><strong>3</strong><span>langues : français, anglais, espagnol</span></div>
           <div class="stat"><strong>2</strong><span>univers : ingénierie & design</span></div>
-          <div class="stat"><strong>1</strong><span>profil hybride et adaptable</span></div>
-          <div class="stat"><strong>4</strong><span>axes : créativité, méthode, digital, communication</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="valeurs" class="values">
-      <div class="container">
-        <div class="section-head fade-up">
-          <div>
-            <h2>Ma façon de travailler</h2>
-            <p class="section-intro">Les valeurs qui guident mes projets.</p>
-          </div>
-        </div>
-        <div class="grid grid-4">
-          <article class="card fade-up"><div class="big-number">01</div><h3>Créer avec intention</h3><p class="muted">Chaque choix visuel ou technique doit avoir un sens.</p></article>
-          <article class="card fade-up"><div class="big-number">02</div><h3>Penser utilisateur</h3><p class="muted">Comprendre les besoins avant de proposer une solution.</p></article>
-          <article class="card fade-up"><div class="big-number">03</div><h3>Apprendre vite</h3><p class="muted">Tester, corriger, recommencer et améliorer.</p></article>
-          <article class="card fade-up"><div class="big-number">04</div><h3>Aller au bout</h3><p class="muted">Transformer une idée en projet concret et présentable.</p></article>
+          <div class="stat"><strong>3</strong><span>langues pratiquées</span></div>
+          <div class="stat"><strong>1</strong><span>vision créative et structurée</span></div>
+          <div class="stat"><strong>∞</strong><span>curiosité et envie d'apprendre</span></div>
         </div>
       </div>
     </section>
@@ -342,87 +335,181 @@
         <div class="section-head fade-up">
           <div>
             <h2>Mes projets</h2>
-            <p class="section-intro">Des projets concrets autour de la création de marque, du webdesign et de la stratégie de communication.</p>
+            <p class="section-intro">Des réalisations qui montrent ma capacité à créer, structurer et communiquer.</p>
           </div>
         </div>
-        <div class="grid grid-3">
+        <div class="grid grid-2">
           <article class="card project-card fade-up">
             <div class="project-cover">Souffle d'Éther</div>
             <div>
               <h3>Création de marque, site web & stratégie de communication</h3>
               <p class="muted">
-                Développement d'un univers de marque complet : identité visuelle, réflexion éditoriale, présence digitale, site web et communication sur Instagram. Ce projet m'a permis de travailler la cohérence entre esthétique, storytelling, expérience utilisateur et stratégie de contenu.
+                Création d'une identité de marque complète : positionnement, univers visuel, site internet, contenus digitaux et stratégie de communication. Un projet qui combine branding, direction artistique, expérience utilisateur et présence en ligne.
               </p>
-              <p class="muted"><strong>Site web :</strong> <a href="https://www.ether-design.fr/" target="_blank" rel="noreferrer">ether-design.fr</a><br>
-              <strong>Instagram :</strong> <a href="https://www.instagram.com/souffledether" target="_blank" rel="noreferrer">@souffledether</a></p>
+              <p>
+                🌐 <a href="https://www.ether-design.fr/" target="_blank" rel="noopener">www.ether-design.fr</a><br>
+                📱 Instagram : <a href="https://www.instagram.com/souffledether/" target="_blank" rel="noopener">@souffledether</a>
+              </p>
             </div>
-            <ul class="project-tags"><li>Branding</li><li>Webdesign</li><li>Communication</li><li>Instagram</li><li>Storytelling</li></ul>
+            <ul class="project-tags">
+              <li>Branding</li>
+              <li>Site web</li>
+              <li>Communication</li>
+              <li>UI/UX</li>
+            </ul>
           </article>
-          <article class="card project-card fade-up upcoming">
+
+          <article class="card project-card fade-up">
+            <div class="project-cover">CV interactif</div>
+            <div>
+              <h3>Portfolio personnel interactif</h3>
+              <p class="muted">
+                Conception et développement d'un CV interactif afin de présenter mon parcours, mes compétences et mes projets de manière plus innovante qu'un CV classique. Le projet met en avant le storytelling, le design responsive et l'expérience utilisateur.
+              </p>
+            </div>
+            <ul class="project-tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>GitHub</li>
+            </ul>
+          </article>
+
+          <article class="card project-card upcoming fade-up">
             <div class="project-cover">Projet à venir</div>
             <div>
-              <h3>Projet en préparation</h3>
-              <p class="muted">Cette section sera complétée prochainement avec un nouveau projet créatif, digital ou stratégique.</p>
+              <h3>En cours de conception</h3>
+              <p class="muted">Espace réservé à une future réalisation : projet web, identité visuelle, refonte UX ou création de contenu.</p>
             </div>
-            <ul class="project-tags"><li>À compléter</li><li>Créativité</li><li>Innovation</li></ul>
+            <ul class="project-tags"><li>À compléter</li><li>Bientôt</li></ul>
           </article>
-          <article class="card project-card fade-up upcoming">
+
+          <article class="card project-card upcoming fade-up">
             <div class="project-cover">Projet à venir</div>
             <div>
-              <h3>Projet en préparation</h3>
-              <p class="muted">Un espace volontairement laissé disponible pour présenter une future réalisation, une étude de cas ou une expérimentation personnelle.</p>
+              <h3>En cours de conception</h3>
+              <p class="muted">Espace réservé à un projet à développer et documenter prochainement.</p>
             </div>
-            <ul class="project-tags"><li>À compléter</li><li>Design</li><li>Digital</li></ul>
+            <ul class="project-tags"><li>À compléter</li><li>Bientôt</li></ul>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="parcours">
+    <section id="formation">
       <div class="container">
         <div class="section-head fade-up">
           <div>
-            <h2>Parcours</h2>
-            <p class="section-intro">Une trajectoire entre études, terrain et création.</p>
+            <h2>Formation</h2>
+            <p class="section-intro">Un parcours académique qui associe rigueur technique et sens créatif.</p>
           </div>
         </div>
-        <div class="card fade-up">
+        <div class="card timeline-card fade-up">
+          <div class="timeline-section-title">🎓 Formation académique</div>
           <div class="timeline-item">
-            <div class="timeline-date">2023 — 2029</div>
-            <div class="timeline"><div class="job-title">Diplôme d'ingénieur mécanique & énergie</div><div class="company">ECAM LaSalle · Lyon</div><ul><li>Formation technique exigeante, gestion de projet, travail d'équipe et résolution de problèmes.</li></ul></div>
+            <div class="timeline-date">2023 – 2029</div>
+            <div class="timeline">
+              <div class="job-title">Diplôme d'ingénieur — Mécanique & Énergie</div>
+              <div class="company">ECAM LaSalle · Lyon</div>
+              <p class="muted">Formation d'ingénieur développant des compétences en analyse, résolution de problèmes complexes, gestion de projets, innovation et travail collaboratif.</p>
+              <span class="timeline-badge">Ingénierie • Innovation • Méthode</span>
+            </div>
           </div>
           <div class="timeline-item">
-            <div class="timeline-date">2025 — 2026</div>
-            <div class="timeline"><div class="job-title">Bachelor Concepteur Designer UI</div><div class="company">STUDI</div><ul><li>Conception d'interfaces, UX/UI, design digital, communication et création de sites web.</li></ul></div>
+            <div class="timeline-date">2025 – 2026</div>
+            <div class="timeline">
+              <div class="job-title">Bachelor Concepteur Designer UI</div>
+              <div class="company">STUDI</div>
+              <p class="muted">Formation axée sur l'UX/UI design, le design thinking, l'identité visuelle, la création web, la communication digitale et la gestion de projet.</p>
+              <span class="timeline-badge">UI/UX • Branding • Digital</span>
+            </div>
           </div>
           <div class="timeline-item">
-            <div class="timeline-date">Mars — Déc. 2025</div>
-            <div class="timeline"><div class="job-title">Préparatrice de commandes</div><div class="company">Phoenix · Chassieu</div><ul><li>Rigueur, exécution des bons de commande, organisation et respect des procédures.</li></ul></div>
-          </div>
-          <div class="timeline-item">
-            <div class="timeline-date">Juillet 2024</div>
-            <div class="timeline"><div class="job-title">Stage opérateur</div><div class="company">Hexcel Composites · Dagneux</div><ul><li>Découverte du secteur technique, maintenance, stocks et réapprovisionnement.</li></ul></div>
-          </div>
-          <div class="timeline-item">
-            <div class="timeline-date">Étés 2023 / 2024 / 2025</div>
-            <div class="timeline"><div class="job-title">Agent responsable hôtelier</div><div class="company">Groupe ACPPA – Les Soleillades</div><ul><li>Service hôtelier, entretien, hygiène, plonge, aide aux résidents et travail en environnement exigeant.</li></ul></div>
+            <div class="timeline-date">2023</div>
+            <div class="timeline">
+              <div class="job-title">Baccalauréat général scientifique</div>
+              <div class="company">Lycée de La Côtière · La Boisse</div>
+              <p class="muted">Parcours scientifique ayant construit les bases de ma rigueur, de mon raisonnement et de ma curiosité technique.</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="personnalite">
+    <section id="experiences">
       <div class="container">
-        <div class="grid grid-2">
-          <article class="card fade-up">
-            <h2>En dehors des études</h2>
-            <p class="muted">Je m'inspire beaucoup de l'art, du design, de la mode, des voyages, de l'architecture et des nouvelles technologies. J'aime observer les tendances, comprendre les cultures visuelles et transformer ces inspirations en idées concrètes.</p>
-            <div class="chips"><span class="chip">Art & design</span><span class="chip">Voyages</span><span class="chip">Mode</span><span class="chip">Architecture</span><span class="chip">IA</span><span class="chip">Cheerleading</span></div>
-          </article>
-          <article class="card soft fade-up">
-            <h2>Pourquoi moi ?</h2>
-            <p class="muted">Parce que je ne me contente pas d'exécuter. J'observe, je comprends, je crée, j'améliore. Et surtout, je prends du plaisir à apprendre quelque chose de nouveau chaque jour.</p>
-          </article>
+        <div class="section-head fade-up">
+          <div>
+            <h2>Expériences professionnelles</h2>
+            <p class="section-intro">Des expériences terrain qui ont renforcé mon autonomie, mon sens du service et mon adaptabilité.</p>
+          </div>
+        </div>
+        <div class="card timeline-card fade-up">
+          <div class="timeline-section-title">💼 Expériences terrain</div>
+          <div class="timeline-item">
+            <div class="timeline-date">Mars 2025 – Déc. 2025</div>
+            <div class="timeline">
+              <div class="job-title">Préparatrice de commandes</div>
+              <div class="company">Phoenix · Chassieu</div>
+              <ul>
+                <li>Lecture et exécution des bons de commande</li>
+                <li>Respect des consignes et des procédures de préparation</li>
+                <li>Rigueur, efficacité et autonomie dans l'exécution des missions</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">Juil. 2024</div>
+            <div class="timeline">
+              <div class="job-title">Stage opérateur</div>
+              <div class="company">Hexcel Composites · Dagneux</div>
+              <ul>
+                <li>Découverte du secteur technique et maintenance</li>
+                <li>Assistance sur des travaux de maintenance</li>
+                <li>Vérification des niveaux de stock et réapprovisionnement</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">Été 2023 / 2024</div>
+            <div class="timeline">
+              <div class="job-title">Agent responsable hôtelier</div>
+              <div class="company">Groupe ACPPA – Les Soleillades</div>
+              <ul>
+                <li>Nettoyage et entretien des différentes zones de l'établissement</li>
+                <li>Entretien de la cuisine et respect des règles d'hygiène</li>
+                <li>Aide à la mobilité des patients en toute sécurité</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">Expérience ponctuelle</div>
+            <div class="timeline">
+              <div class="job-title">Vente en boutique familiale</div>
+              <div class="company">Aix-en-Provence</div>
+              <ul>
+                <li>Accueil et conseil clientèle</li>
+                <li>Présentation des produits et mise en valeur de l'espace de vente</li>
+                <li>Développement de l'aisance relationnelle et du sens du service</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="valeurs">
+      <div class="container">
+        <div class="section-head fade-up">
+          <div>
+            <h2>Ma façon de travailler</h2>
+            <p class="section-intro">Une approche centrée sur l'amélioration continue et l'impact.</p>
+          </div>
+        </div>
+        <div class="grid grid-3">
+          <article class="card fade-up"><div class="big-number">01</div><h3>Observer</h3><p class="muted">Comprendre le contexte, les besoins et les attentes avant de proposer une solution.</p></article>
+          <article class="card fade-up"><div class="big-number">02</div><h3>Créer</h3><p class="muted">Transformer une idée en support clair, esthétique et cohérent avec une identité.</p></article>
+          <article class="card fade-up"><div class="big-number">03</div><h3>Améliorer</h3><p class="muted">Tester, ajuster et faire évoluer chaque projet avec méthode et exigence.</p></article>
         </div>
       </div>
     </section>
@@ -431,28 +518,32 @@
       <div class="container">
         <div class="card contact-card fade-up">
           <div>
-            <h2>Continuons la conversation</h2>
-            <p class="muted">Si vous êtes arrivé jusqu'ici, c'est probablement que mon profil a éveillé votre curiosité.</p>
+            <h2>Contact</h2>
+            <p class="muted">Si mon profil a éveillé votre curiosité, continuons la conversation.</p>
             <ul class="contact-list">
               <li>Email : <a href="mailto:thongsythavong.maya@gmail.com">thongsythavong.maya@gmail.com</a></li>
               <li>Téléphone : <a href="tel:+33665061028">+33 6 65 06 10 28</a></li>
-              <li>LinkedIn : <a href="https://www.linkedin.com/in/maya-thongsythavong-1101762b1" target="_blank" rel="noreferrer">maya-thongsythavong-1101762b1</a></li>
-              <li>Localisation : Balan / Lyon · mobile Genève</li>
+              <li>LinkedIn : <a href="https://www.linkedin.com/in/maya-thongsythavong-1101762b1" target="_blank" rel="noopener">maya-thongsythavong</a></li>
+              <li>Localisation : Balan / Lyon</li>
             </ul>
           </div>
-          <div><a class="btn btn-primary" href="mailto:thongsythavong.maya@gmail.com">Discutons ensemble</a></div>
+          <div>
+            <a class="btn btn-primary" href="mailto:thongsythavong.maya@gmail.com">Discutons ensemble</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container">CV interactif de Maya Thongsythavong · Portfolio créatif, professionnel et hébergeable sur GitHub Pages.</div>
+    <div class="container">Portfolio interactif de Maya Thongsythavong · Créativité, innovation et parcours hybride.</div>
   </footer>
 
   <script>
     const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => { if (entry.isIntersecting) entry.target.classList.add('show'); });
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) entry.target.classList.add('show');
+      });
     }, { threshold: 0.12 });
     document.querySelectorAll('.fade-up').forEach((el) => observer.observe(el));
 
@@ -461,7 +552,7 @@
     window.addEventListener('scroll', () => {
       let current = '';
       sections.forEach(section => {
-        const sectionTop = section.offsetTop - 130;
+        const sectionTop = section.offsetTop - 140;
         if (scrollY >= sectionTop) current = section.getAttribute('id');
       });
       navLinks.forEach(link => {
@@ -470,22 +561,10 @@
       });
     });
 
-    const dot = document.querySelector('.cursor-dot');
+    const cursor = document.querySelector('.cursor-dot');
     window.addEventListener('mousemove', (e) => {
-      dot.style.left = e.clientX + 'px';
-      dot.style.top = e.clientY + 'px';
-    });
-
-    document.querySelectorAll('.card, .portrait-card').forEach((card) => {
-      card.addEventListener('mousemove', (e) => {
-        const rect = card.getBoundingClientRect();
-        const x = e.clientX - rect.left;
-        const y = e.clientY - rect.top;
-        const rotateX = ((y / rect.height) - 0.5) * -2.2;
-        const rotateY = ((x / rect.width) - 0.5) * 2.2;
-        card.style.transform = `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-3px)`;
-      });
-      card.addEventListener('mouseleave', () => { card.style.transform = ''; });
+      cursor.style.left = e.clientX + 'px';
+      cursor.style.top = e.clientY + 'px';
     });
   </script>
 </body>
